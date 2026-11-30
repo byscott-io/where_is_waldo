@@ -146,10 +146,10 @@
     "@babel/helper-string-parser" "^7.29.7"
     "@babel/helper-validator-identifier" "^7.29.7"
 
-"@byscott-io/eslint-config@^0.2.0":
-  version "0.2.0"
-  resolved "https://registry.yarnpkg.com/@byscott-io/eslint-config/-/eslint-config-0.2.0.tgz#9924cb021ee72bb7a0647be79720540370b92c17"
-  integrity sha512-g8H/4oscZWJf8ub4mXRI7LCuUg/S9Wu9fv+whOrsJnz7WENi57Ba3bN8L9YX/6H72EMbpBB05sI+IrR8RTQPFg==
+"@byscott-io/eslint-config@^0.3.1":
+  version "0.3.1"
+  resolved "https://registry.yarnpkg.com/@byscott-io/eslint-config/-/eslint-config-0.3.1.tgz#f493827e1c8b5446203350e901655e8b0b10c1cd"
+  integrity sha512-hEsVpIskPVfu3SI+DnIfa4oETHe+C4zyKH2TKFxHyw5yoFC8sQXJRdiiFGjP/sZ8jtz6lrteQOHnmY3zDLiuvA==
   dependencies:
     "@eslint/js" "^9.39.2"
     "@typescript-eslint/eslint-plugin" "^8.68.0"
