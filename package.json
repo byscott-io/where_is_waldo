@@ -70,7 +70,7 @@
     "access": "public"
   },
   "resolutions": {
-    "axios": "^1.21.0",
+    "axios": "^1.23.0",
     "browserslist": "^4.29.5",
     "follow-redirects": "^1.16.2",
     "joi": "^18.3.0",
