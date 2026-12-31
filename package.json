@@ -74,7 +74,7 @@
     "browserslist": "^4.29.5",
     "follow-redirects": "^1.16.2",
     "joi": "^18.3.0",
-    "js-yaml": "^4.3.2",
+    "js-yaml": "^4.3.3",
     "minimatch": "^11.0.10",
     "postcss": "^8.5.32",
     "qs": "^6.17.1",
