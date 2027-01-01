@@ -35,7 +35,7 @@
     "@rollup/plugin-node-resolve": "^16.1.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
-    "cypress": "^16.5.1",
+    "cypress": "^16.7.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.11.0",
     "jsdom": "^31.2.0",
@@ -44,7 +44,7 @@
     "rollup": "^4.70.2",
     "rollup-plugin-esbuild": "^6.2.1",
     "start-server-and-test": "^3.0.12",
-    "vite": "^8.4.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "repository": {
